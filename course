@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transformação Emocional Consciente</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0d9488, #14b8a6);
+    color: #ffffff;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.section {
+    background: rgba(0,0,0,0.30);
+    border-radius: 18px;
+    padding: 50px 40px;
+    margin-bottom: 40px;
+}
+
+.center {
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.55);
+}
+
+h1 {
+    font-size: 42px;
+    color: #fef08a;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: normal;
+    color: #ecfeff;
+}
+
+h3 {
+    color: #fef08a;
+    margin-top: 0;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.highlight {
+    color: #fef08a;
+    font-weight: bold;
+}
+
+ul {
+    margin-top: 25px;
+}
+
+ul li {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.cta {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.cta a {
+    display: inline-block;
+    background: #facc15;
+    color: #000;
+    padding: 22px 55px;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 16px;
+    animation: pulse 1.5s infinite;
+}
+
+.cta a:hover {
+    background: #fde047;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.06); }
+    100% { transform: scale(1); }
+}
+
+.testimonial {
+    background: rgba(255,255,255,0.10);
+    border-left: 6px solid #facc15;
+    padding: 30px;
+    border-radius: 14px;
+}
+
+.footer-note {
+    font-size: 15px;
+    opacity: 0.9;
+    margin-top: 15px;
+}
+
+/* BOTÃO FLUTUANTE */
+.float-cta {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+    background: #facc15;
+    color: #000;
+    padding: 18px 35px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 12px;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    animation: pulse 1.6s infinite;
+}
+
+.float-cta:hover {
+    background: #fde047;
+}
+
+/* CONTADOR DE URGÊNCIA */
+.countdown {
+    text-align: center;
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    font-size: 20px;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- CONTADOR -->
+<div class="countdown" id="countdown">
+    ⚡ Oferta especial termina em <span id="timer">10:00:00</span>
+</div>
+
+<!-- ATENÇÃO -->
+<div class="section center">
+    <img src="CURSO TEC.jpg" alt="Transformação Emocional Consciente">
+    <h1>Transformação Emocional Consciente</h1>
+    <h2>Quebra de Bloqueios • Reprogramação Mental • Novo Mindset</h2>
+    <p>
+        Se sentes que a tua vida não avança, mesmo tentando de tudo,
+        o problema <span class="highlight">não é falta de esforço</span>.
+        O que te trava são bloqueios emocionais e mentais invisíveis.
+    </p>
+    <div class="cta">
+        <a href="https://odontocoachclinica.hotmart.host/transformacao-emocional-consciente-quebra-de-bloqueio-despertar-do-novo-mindset-db4bfb57-58a4-4c04-85f5-a3b5e5e9beb6" target="_blank">QUERO MUDAR AGORA</a>
+    </div>
+</div>
+
+<!-- INTERESSE -->
+<div class="section">
+    <h3>Porque continuas travado?</h3>
+    <p>
+        A maioria das pessoas vive presa a padrões emocionais inconscientes:
+        medo, autossabotagem, insegurança, culpa e crenças limitantes.
+        Enquanto estes padrões não são reprogramados, <span class="highlight">
+        nenhuma mudança externa se sustenta</span>.
+    </p>
+</div>
+
+<!-- DESEJO -->
+<div class="section">
+    <h3>O que este curso faz por ti</h3>
+    <p>
+        O <span class="highlight">Transformação Emocional Consciente</span> é um
+        <strong>curso 100% online</strong> criado para atuar na raiz do problema:
+        a mente e as emoções.
+    </p>
+
+    <ul>
+        <li>✔ Quebra bloqueios emocionais profundos</li>
+        <li>✔ Reprograma crenças limitantes</li>
+        <li>✔ Desenvolve inteligência emocional</li>
+        <li>✔ Aumenta foco, clareza e confiança</li>
+        <li>✔ Cria mudanças reais e duradouras</li>
+    </ul>
+</div>
+
+<!-- PROVA / AUTORIDADE -->
+<div class="section">
+    <h3>Depoimento real</h3>
+    <div class="testimonial">
+        <p>
+            “A minha vida foi completamente transformada através da
+            <strong>reprogramação mental</strong> e do desenvolvimento da
+            <strong>inteligência emocional</strong>.
+            Quando mudei a forma como penso e sinto, tudo mudou:
+            decisões, resultados, relacionamentos e a minha própria identidade.
+            Este método não é motivação passageira, é transformação real.”
+        </p>
+        <p><strong>— Criador do Método Transformação Emocional Consciente</strong></p>
+    </div>
+</div>
+
+<!-- AÇÃO FINAL -->
+<div class="section center">
+    <h3>Começa agora a tua transformação</h3>
+    <p>
+        ✔ Acesso imediato<br>
+        ✔ Curso 100% online<br>
+        ✔ Estuda ao teu ritmo
+    </p>
+
+    <div class="cta">
+        <a href="https://odontocoachclinica.hotmart.host/transformacao-emocional-consciente-quebra-de-bloqueio-despertar-do-novo-mindset-db4bfb57-58a4-4c04-85f5-a3b5e5e9beb6" target="_blank">COMPRAR AGORA</a>
+    </div>
+
+    <div class="footer-note">
+        ⚡ A decisão que muda tudo começa aqui
+    </div>
+</div>
+
+</div>
+
+<!-- BOTÃO FLUTUANTE -->
+<a href="https://odontocoachclinica.hotmart.host/transformacao-emocional-consciente-quebra-de-bloqueio-despertar-do-novo-mindset-db4bfb57-58a4-4c04-85f5-a3b5e5e9beb6" class="float-cta" target="_blank">QUERO MUDAR AGORA</a>
+
+<script>
+// CONTADOR DE URGÊNCIA
+function startCountdown(duration, display) {
+    var timer = duration, hours, minutes, seconds;
+    setInterval(function () {
+        hours = parseInt(timer / 3600, 10);
+        minutes = parseInt((timer % 3600) / 60, 10);
+        seconds = parseInt(timer % 60, 10);
+
+        hours = hours < 10 ? "0"+hours : hours;
+        minutes = minutes < 10 ? "0"+minutes : minutes;
+        seconds = seconds < 10 ? "0"+seconds : seconds;
+
+        display.textContent = hours + ":" + minutes + ":" + seconds;
+
+        if (--timer < 0) {
+            timer = 0;
+        }
+    }, 1000);
+}
+
+window.onload = function () {
+    var duration = 10*60*60; // 10 horas
+    var display = document.querySelector('#timer');
+    startCountdown(duration, display);
+};
+</script>
+
+</body>
+</html>
